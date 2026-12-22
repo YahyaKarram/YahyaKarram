@@ -19,6 +19,8 @@ Python, Google Sheets and Apps Script, Google Apps, SQL, CSV/Excel, and plain
 command-line tooling. I prefer a script someone can read over a platform nobody
 understands.
 
+**Portfolio site:** https://yahyakarram.github.io
+
 **Demo projects in this account**
 
 | Repository | What it shows |
@@ -29,6 +31,8 @@ understands.
 | [business-data-extraction](https://github.com/YahyaKarram/business-data-extraction) | Turning HTML tables into one clean CSV with normalised prices |
 | [ai-company-research](https://github.com/YahyaKarram/ai-company-research) | Building a company research brief from structured signals |
 | [outreach-management-demo](https://github.com/YahyaKarram/outreach-management-demo) | Tracking cold outreach and follow-ups in one SQLite file |
+
+The site above collects all six in one page.
 
 All six are demonstrations written for this account. The data in them is
 synthetic; none of it is client work.
